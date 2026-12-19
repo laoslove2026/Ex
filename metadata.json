@@ -1,0 +1,6 @@
+{
+  "name": "환율 플러스 · Currency Plus",
+  "description": "실시간 환율 조회, 계산기, 즐겨찾기, 과거 환율 추이 그래프를 제공하는 다국어 스마트 환율 변환기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
